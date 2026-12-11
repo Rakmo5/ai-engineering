@@ -3,7 +3,7 @@
 Welcome to my personal **AI Engineering & Autonomous Agents** workspace and repository! This repo contains a comprehensive, **60-module production curriculum** covering the end-to-end lifecycle of modern Generative AI systems: from tokenomics, advanced hybrid RAG, and rigorous evaluations to LangGraph stateful loops, multi-agent swarms, Model Context Protocol (MCP), and enterprise security guardrails.
 
 <p align="left">
-  <img src="https://img.shields.io/badge/AI%20Engineering-4%20%2F%2060%20Completed-indigo?style=for-the-badge&logo=openai" alt="Modules Completed">
+  <img src="https://img.shields.io/badge/AI%20Engineering-5%20%2F%2060%20Completed-indigo?style=for-the-badge&logo=openai" alt="Modules Completed">
   <img src="https://img.shields.io/badge/Framework-LangGraph%20%7C%20FastMCP%20%7C%20FastAPI-blue?style=for-the-badge" alt="Framework">
   <img src="https://img.shields.io/badge/Focus-Production%20Agents%20%7C%20Advanced%20RAG-darkgreen?style=for-the-badge" alt="Focus">
   <img src="https://img.shields.io/badge/Track-0%20to%20Production%20Hero-purple?style=for-the-badge" alt="Track">
@@ -21,7 +21,7 @@ Track my interactive progress through the 11 phases of AI Engineering below:
 
 | Phase | Modules Completed | Progress Percentage | Status |
 | :--- | :---: | :---: | :---: |
-| **Phase 0**: Engineering Foundations & Modern Python Backend (Lessons 1–5) | 4 / 5 | 80.0% | 🟢 Active |
+| **Phase 0**: Engineering Foundations & Modern Python Backend (Lessons 1–5) | 5 / 5 | 100.0% | 🏆 Completed |
 | **Phase 1**: LLM Application Engineering & Structured Outputs (Lessons 6–11) | 0 / 6 | 0.0% | ⚪ Not Started |
 | **Phase 2**: Advanced Retrieval-Augmented Generation (RAG) (Lessons 12–19) | 0 / 8 | 0.0% | ⚪ Not Started |
 | **Phase 3**: RAG & LLM Evaluation Frameworks (Lessons 20–24) | 0 / 5 | 0.0% | ⚪ Not Started |
@@ -32,7 +32,7 @@ Track my interactive progress through the 11 phases of AI Engineering below:
 | **Phase 8**: Production Engineering & System Scalability (Lessons 47–52) | 0 / 6 | 0.0% | ⚪ Not Started |
 | **Phase 9**: AI Security, Red Teaming & Responsible Autonomy (Lessons 53–56) | 0 / 4 | 0.0% | ⚪ Not Started |
 | **Phase 10**: Capstone: Production Autonomous Research & Synthesis Agent (Lessons 57–60) | 0 / 4 | 0.0% | ⚪ Not Started |
-| **TOTAL** | **4 / 60** | **6.7%** | **🧠 Engineering Grind** |
+| **TOTAL** | **5 / 60** | **8.3%** | **🧠 Engineering Grind** |
 
 > 📱 **1-Tap Interactive Mobile Checklist**: You can directly check off completed lessons on your phone anytime:  
 > 👉 [**Open Interactive Checkbox Issue #1**](https://github.com/Rakmo5/ai-engineering/issues/1)
@@ -43,16 +43,16 @@ Track my interactive progress through the 11 phases of AI Engineering below:
 
 > **📱 Mobile Dashboard**: Watch your current video lesson, review the key interview concepts, and complete the hands-on engineering task straight from your phone or laptop!
 
-### **Lesson #5: [Phase 0 Checkpoint: Integrated Async REST Backend](https://www.youtube.com/watch?v=T0JXFhJ7pM0)**
-* **Phase:** `Phase 0` | **Category:** `Integration Checkpoint`
-* **Core Concepts & Interview Skills:** `FastAPI + Async SQLAlchemy/SQLModel + Pydantic validation + unit testing with Pytest`
+### **Lesson #6: [Tokenomics, Context Windows & The Attention Mechanism](https://www.youtube.com/watch?v=zjkBMFhNj_g)**
+* **Phase:** `Phase 1` | **Category:** `LLM Mechanics`
+* **Core Concepts & Interview Skills:** `BPE tokenization, tiktoken, context window degradation, token pricing, lost in the middle phenomenon`
 
 #### 🎥 Video & Documentation Resources
-* ▶️ **Primary Video Resource:** [Watch Lesson #5 Video Tutorial](https://www.youtube.com/watch?v=T0JXFhJ7pM0)
-* 📖 **Official Reference / Documentation:** [Read Documentation / Guide](https://sqlmodel.tiangolo.com/)
+* ▶️ **Primary Video Resource:** [Watch Lesson #6 Video Tutorial](https://www.youtube.com/watch?v=zjkBMFhNj_g)
+* 📖 **Official Reference / Documentation:** [Read Documentation / Guide](https://github.com/openai/tiktoken)
 
 #### 🛠️ Hands-On Practice Task
-> **Assignment:** Implement an end-to-end async CRUD service with automated pytest fixtures and clean exception handlers.
+> **Assignment:** Measure token usage across 5 prompts using tiktoken and build a prompt budget estimator.
 
 ---
 
@@ -86,7 +86,7 @@ ai-engineering/
 
 
 <details>
-<summary><b>🛠️ Phase 0: Engineering Foundations & Modern Python Backend (Lessons 1–5) (4/5 Completed)</b></summary>
+<summary><b>🛠️ Phase 0: Engineering Foundations & Modern Python Backend (Lessons 1–5) (5/5 Completed)</b></summary>
 <br>
 
 | No. | Module Name | Key Concepts | Primary Video Link | Official Docs | Practice Task | Checkbox Status |
@@ -95,7 +95,7 @@ ai-engineering/
 | 2 | AsyncIO & Concurrent Programming in Python | `Event loop, async/await, asyncio.gather, TaskGroup, handling race conditions, timeouts` | [Watch Video](https://www.youtube.com/watch?v=Qb9s3UiMSTA) | [Read Docs](https://docs.python.org/3/library/asyncio.html) | Build an asynchronous batch fetcher that runs concurrent API calls with a semaphore limit of 5. | `[x]` ✅ Completed |
 | 3 | RESTful APIs & FastAPI Architecture | `APIRouter, dependency injection (Depends), request/response lifecycle, middleware, status codes` | [Watch Video](https://www.youtube.com/watch?v=0sOvCWFmrtA) | [Read Docs](https://fastapi.tiangolo.com/tutorial/) | Build a FastAPI microservice with GET/POST endpoints, dependency injection, and Pydantic validation. | `[x]` ✅ Completed |
 | 4 | PostgreSQL, Relational Data & pgvector Foundations | `Relational schemas, indexing (B-Tree vs GIN), ACID transactions, connection pools, vector cosine distance` | [Watch Video](https://www.youtube.com/watch?v=qw--VYLpxG4) | [Read Docs](https://github.com/pgvector/pgvector) | Design a PostgreSQL schema for conversation threads and messages with foreign key constraints and pgvector index. | `[x]` ✅ Completed |
-| 5 | Phase 0 Checkpoint: Integrated Async REST Backend | `FastAPI + Async SQLAlchemy/SQLModel + Pydantic validation + unit testing with Pytest` | [Watch Video](https://www.youtube.com/watch?v=T0JXFhJ7pM0) | [Read Docs](https://sqlmodel.tiangolo.com/) | Implement an end-to-end async CRUD service with automated pytest fixtures and clean exception handlers. | `[ ]` ⚪ Not Started |
+| 5 | Phase 0 Checkpoint: Integrated Async REST Backend | `FastAPI + Async SQLAlchemy/SQLModel + Pydantic validation + unit testing with Pytest` | [Watch Video](https://www.youtube.com/watch?v=T0JXFhJ7pM0) | [Read Docs](https://sqlmodel.tiangolo.com/) | Implement an end-to-end async CRUD service with automated pytest fixtures and clean exception handlers. | `[x]` ✅ Completed |
 
 </details>
 
