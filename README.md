@@ -3,7 +3,7 @@
 Welcome to my personal **AI Engineering & Autonomous Agents** workspace and repository! This repo contains a comprehensive, **60-module production curriculum** covering the end-to-end lifecycle of modern Generative AI systems: from tokenomics, advanced hybrid RAG, and rigorous evaluations to LangGraph stateful loops, multi-agent swarms, Model Context Protocol (MCP), and enterprise security guardrails.
 
 <p align="left">
-  <img src="https://img.shields.io/badge/AI%20Engineering-5%20%2F%2060%20Completed-indigo?style=for-the-badge&logo=openai" alt="Modules Completed">
+  <img src="https://img.shields.io/badge/AI%20Engineering-7%20%2F%2060%20Completed-indigo?style=for-the-badge&logo=openai" alt="Modules Completed">
   <img src="https://img.shields.io/badge/Framework-LangGraph%20%7C%20FastMCP%20%7C%20FastAPI-blue?style=for-the-badge" alt="Framework">
   <img src="https://img.shields.io/badge/Focus-Production%20Agents%20%7C%20Advanced%20RAG-darkgreen?style=for-the-badge" alt="Focus">
   <img src="https://img.shields.io/badge/Track-0%20to%20Production%20Hero-purple?style=for-the-badge" alt="Track">
@@ -22,7 +22,7 @@ Track my interactive progress through the 11 phases of AI Engineering below:
 | Phase | Modules Completed | Progress Percentage | Status |
 | :--- | :---: | :---: | :---: |
 | **Phase 0**: Engineering Foundations & Modern Python Backend (Lessons 1–5) | 5 / 5 | 100.0% | 🏆 Completed |
-| **Phase 1**: LLM Application Engineering & Structured Outputs (Lessons 6–11) | 0 / 6 | 0.0% | ⚪ Not Started |
+| **Phase 1**: LLM Application Engineering & Structured Outputs (Lessons 6–11) | 2 / 6 | 33.3% | 🟢 Active |
 | **Phase 2**: Advanced Retrieval-Augmented Generation (RAG) (Lessons 12–19) | 0 / 8 | 0.0% | ⚪ Not Started |
 | **Phase 3**: RAG & LLM Evaluation Frameworks (Lessons 20–24) | 0 / 5 | 0.0% | ⚪ Not Started |
 | **Phase 4**: Function Calling & The Agent Loop (Lessons 25–29) | 0 / 5 | 0.0% | ⚪ Not Started |
@@ -32,7 +32,7 @@ Track my interactive progress through the 11 phases of AI Engineering below:
 | **Phase 8**: Production Engineering & System Scalability (Lessons 47–52) | 0 / 6 | 0.0% | ⚪ Not Started |
 | **Phase 9**: AI Security, Red Teaming & Responsible Autonomy (Lessons 53–56) | 0 / 4 | 0.0% | ⚪ Not Started |
 | **Phase 10**: Capstone: Production Autonomous Research & Synthesis Agent (Lessons 57–60) | 0 / 4 | 0.0% | ⚪ Not Started |
-| **TOTAL** | **5 / 60** | **8.3%** | **🧠 Engineering Grind** |
+| **TOTAL** | **7 / 60** | **11.7%** | **🧠 Engineering Grind** |
 
 > 📱 **1-Tap Interactive Mobile Checklist**: You can directly check off completed lessons on your phone anytime:  
 > 👉 [**Open Interactive Checkbox Issue #1**](https://github.com/Rakmo5/ai-engineering/issues/1)
@@ -100,14 +100,14 @@ ai-engineering/
 </details>
 
 <details>
-<summary><b>⚡ Phase 1: LLM Application Engineering & Structured Outputs (Lessons 6–11) (0/6 Completed)</b></summary>
+<summary><b>⚡ Phase 1: LLM Application Engineering & Structured Outputs (Lessons 6–11) (2/6 Completed)</b></summary>
 <br>
 
 | No. | Module Name | Key Concepts | Primary Video Link | Official Docs | Practice Task | Checkbox Status |
 | :---: | :--- | :--- | :---: | :---: | :--- | :---: |
 | 6 | Tokenomics, Context Windows & The Attention Mechanism | `BPE tokenization, tiktoken, context window degradation, token pricing, lost in the middle phenomenon` | [Watch Video](https://www.youtube.com/watch?v=zjkBMFhNj_g) | [Read Docs](https://github.com/openai/tiktoken) | Measure token usage across 5 prompts using tiktoken and build a prompt budget estimator. | `[ ]` ⚪ Not Started |
-| 7 | Prompt Engineering, Roles & Few-Shot In-Context Learning | `System vs User vs Assistant vs Tool messages, few-shot prompting, chain-of-thought (CoT), prompt versioning` | [Watch Video](https://www.youtube.com/watch?v=jC4v5AS4RIM) | [Read Docs](https://learnprompting.org/) | Implement dynamic few-shot prompt templates with Jinja2 and version them systematically in Git. | `[ ]` ⚪ Not Started |
-| 8 | Structured Outputs & JSON Schema Enforcement | `OpenAI strict mode, grammar-constrained sampling, Instructor library, JSON schema generation` | [Watch Video](https://www.youtube.com/watch?v=yj-wSRJwrrc) | [Read Docs](https://developers.openai.com/api/docs/guides/structured-outputs) | Extract structured entity records (companies, funding, dates) from messy unstructured text with 100% schema compliance. | `[ ]` ⚪ Not Started |
+| 7 | Prompt Engineering, Roles & Few-Shot In-Context Learning | `System vs User vs Assistant vs Tool messages, few-shot prompting, chain-of-thought (CoT), prompt versioning` | [Watch Video](https://www.youtube.com/watch?v=jC4v5AS4RIM) | [Read Docs](https://learnprompting.org/) | Implement dynamic few-shot prompt templates with Jinja2 and version them systematically in Git. | `[x]` ✅ Completed |
+| 8 | Structured Outputs & JSON Schema Enforcement | `OpenAI strict mode, grammar-constrained sampling, Instructor library, JSON schema generation` | [Watch Video](https://www.youtube.com/watch?v=yj-wSRJwrrc) | [Read Docs](https://developers.openai.com/api/docs/guides/structured-outputs) | Extract structured entity records (companies, funding, dates) from messy unstructured text with 100% schema compliance. | `[x]` ✅ Completed |
 | 9 | Streaming Responses & SSE (Server-Sent Events) | `Token streaming chunks, async generators, SSE protocol in FastAPI, user experience latency` | [Watch Video](https://www.youtube.com/watch?v=pnK1O_FCM9w) | [Read Docs](https://fastapi.tiangolo.com/advanced/custom-response/#streamingresponse) | Build a FastAPI endpoint that streams LLM tokens to the client over Server-Sent Events with stop words. | `[ ]` ⚪ Not Started |
 | 10 | Provider Abstraction, AWS Bedrock & Cost Tracking (LiteLLM / boto3) | `LiteLLM, AWS Bedrock boto3 Converse API, Claude 3.5 Sonnet on AWS, exponential backoff with jitter, rate limit backoff (429), cost calculation` | [Watch Video](https://www.youtube.com/watch?v=TsLiW91GjPM) | [Read Docs](https://explore.skillbuilder.aws/learn/course/external/view/elearning/17539/amazon-bedrock-getting-started) | Build a wrapper that falls back across providers (OpenAI / AWS Bedrock Claude 3.5 Sonnet) while tracking exact USD cost. | `[ ]` ⚪ Not Started |
 | 11 | Phase 1 Capstone: Enterprise Extraction Microservice | `Pydantic + Structured Outputs + LiteLLM + Streaming + Cost monitoring + Prometheus latency tracking` | [Watch Video](https://www.youtube.com/watch?v=rV3HJ4LEZ7k) | [Read Docs](https://platform.openai.com/docs/guides/production-best-practices) | Deploy a production-ready extraction API that validates invoices, records latencies, and logs usage metrics. | `[ ]` ⚪ Not Started |
