@@ -73,7 +73,7 @@ if __name__ == "__main__":
         
     # Test 2: Stop-word halts stream early
     with client.stream(
-        "POST","/chat/stream",json={"prompt":"Explain SSE","stop_word":"over"}
+        "POST","/chat/stream",json={"prompt":"Explain SSE","stop_word":"SSE"}
     ) as resp:
         assert resp.status_code == 200
         lines = [line for line in resp.iter_lines() if line]
