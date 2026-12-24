@@ -3,7 +3,7 @@
 Welcome to my personal **AI Engineering & Autonomous Agents** workspace and repository! This repo contains a comprehensive, **60-module production curriculum** covering the end-to-end lifecycle of modern Generative AI systems: from tokenomics, advanced hybrid RAG, and rigorous evaluations to LangGraph stateful loops, multi-agent swarms, Model Context Protocol (MCP), and enterprise security guardrails.
 
 <p align="left">
-  <img src="https://img.shields.io/badge/AI%20Engineering-11%20%2F%2060%20Completed-indigo?style=for-the-badge&logo=openai" alt="Modules Completed">
+  <img src="https://img.shields.io/badge/AI%20Engineering-12%20%2F%2060%20Completed-indigo?style=for-the-badge&logo=openai" alt="Modules Completed">
   <img src="https://img.shields.io/badge/Framework-LangGraph%20%7C%20FastMCP%20%7C%20FastAPI-blue?style=for-the-badge" alt="Framework">
   <img src="https://img.shields.io/badge/Focus-Production%20Agents%20%7C%20Advanced%20RAG-darkgreen?style=for-the-badge" alt="Focus">
   <img src="https://img.shields.io/badge/Track-0%20to%20Production%20Hero-purple?style=for-the-badge" alt="Track">
@@ -23,7 +23,7 @@ Track my interactive progress through the 11 phases of AI Engineering below:
 | :--- | :---: | :---: | :---: |
 | **Phase 0**: Engineering Foundations & Modern Python Backend (Lessons 1–5) | 5 / 5 | 100.0% | 🏆 Completed |
 | **Phase 1**: LLM Application Engineering & Structured Outputs (Lessons 6–11) | 6 / 6 | 100.0% | 🏆 Completed |
-| **Phase 2**: Advanced Retrieval-Augmented Generation (RAG) (Lessons 12–19) | 0 / 8 | 0.0% | ⚪ Not Started |
+| **Phase 2**: Advanced Retrieval-Augmented Generation (RAG) (Lessons 12–19) | 1 / 8 | 12.5% | 🟢 Active |
 | **Phase 3**: RAG & LLM Evaluation Frameworks (Lessons 20–24) | 0 / 5 | 0.0% | ⚪ Not Started |
 | **Phase 4**: Function Calling & The Agent Loop (Lessons 25–29) | 0 / 5 | 0.0% | ⚪ Not Started |
 | **Phase 5**: Stateful Workflows with LangGraph (Lessons 30–36) | 0 / 7 | 0.0% | ⚪ Not Started |
@@ -32,7 +32,7 @@ Track my interactive progress through the 11 phases of AI Engineering below:
 | **Phase 8**: Production Engineering & System Scalability (Lessons 47–52) | 0 / 6 | 0.0% | ⚪ Not Started |
 | **Phase 9**: AI Security, Red Teaming & Responsible Autonomy (Lessons 53–56) | 0 / 4 | 0.0% | ⚪ Not Started |
 | **Phase 10**: Capstone: Production Autonomous Research & Synthesis Agent (Lessons 57–60) | 0 / 4 | 0.0% | ⚪ Not Started |
-| **TOTAL** | **11 / 60** | **18.3%** | **🧠 Engineering Grind** |
+| **TOTAL** | **12 / 60** | **20.0%** | **🧠 Engineering Grind** |
 
 > 📱 **1-Tap Interactive Mobile Checklist**: You can directly check off completed lessons on your phone anytime:  
 > 👉 [**Open Interactive Checkbox Issue #1**](https://github.com/Rakmo5/ai-engineering/issues/1)
@@ -43,16 +43,16 @@ Track my interactive progress through the 11 phases of AI Engineering below:
 
 > **📱 Mobile Dashboard**: Watch your current video lesson, review the key interview concepts, and complete the hands-on engineering task straight from your phone or laptop!
 
-### **Lesson #12: [Document Ingestion, Parsing & Multimodal Extraction](https://www.youtube.com/watch?v=2TJxpyO3ei4)**
-* **Phase:** `Phase 2` | **Category:** `Document Ingestion`
-* **Core Concepts & Interview Skills:** `PDF layout parsing, OCR, tables & formulas handling, Unstructured / LlamaParse / PyMuPDF`
+### **Lesson #13: [Chunking Strategies: Semantic, Recursive & Parent-Child](https://www.youtube.com/watch?v=8OJC21T2SL4)**
+* **Phase:** `Phase 2` | **Category:** `Chunking Strategies`
+* **Core Concepts & Interview Skills:** `Fixed vs Recursive character splitting, semantic boundary chunking, small-to-big / parent-child chunks`
 
 #### 🎥 Video & Documentation Resources
-* ▶️ **Primary Video Resource:** [Watch Lesson #12 Video Tutorial](https://www.youtube.com/watch?v=2TJxpyO3ei4)
-* 📖 **Official Reference / Documentation:** [Read Documentation / Guide](https://docs.llamaindex.ai/en/stable/module_guides/loading/documents_and_nodes/)
+* ▶️ **Primary Video Resource:** [Watch Lesson #13 Video Tutorial](https://www.youtube.com/watch?v=8OJC21T2SL4)
+* 📖 **Official Reference / Documentation:** [Read Documentation / Guide](https://python.langchain.com/docs/how_to/#text-splitters)
 
 #### 🛠️ Hands-On Practice Task
-> **Assignment:** Ingest complex 2-column PDFs with tables and extract clean structured markdown nodes.
+> **Assignment:** Compare chunk coherence between recursive splitting and semantic similarity chunking on legal documents.
 
 ---
 
@@ -115,12 +115,12 @@ ai-engineering/
 </details>
 
 <details>
-<summary><b>🔍 Phase 2: Advanced Retrieval-Augmented Generation (RAG) (Lessons 12–19) (0/8 Completed)</b></summary>
+<summary><b>🔍 Phase 2: Advanced Retrieval-Augmented Generation (RAG) (Lessons 12–19) (1/8 Completed)</b></summary>
 <br>
 
 | No. | Module Name | Key Concepts | Primary Video Link | Official Docs | Practice Task | Checkbox Status |
 | :---: | :--- | :--- | :---: | :---: | :--- | :---: |
-| 12 | Document Ingestion, Parsing & Multimodal Extraction | `PDF layout parsing, OCR, tables & formulas handling, Unstructured / LlamaParse / PyMuPDF` | [Watch Video](https://www.youtube.com/watch?v=2TJxpyO3ei4) | [Read Docs](https://docs.llamaindex.ai/en/stable/module_guides/loading/documents_and_nodes/) | Ingest complex 2-column PDFs with tables and extract clean structured markdown nodes. | `[ ]` ⚪ Not Started |
+| 12 | Document Ingestion, Parsing & Multimodal Extraction | `PDF layout parsing, OCR, tables & formulas handling, Unstructured / LlamaParse / PyMuPDF` | [Watch Video](https://www.youtube.com/watch?v=2TJxpyO3ei4) | [Read Docs](https://docs.llamaindex.ai/en/stable/module_guides/loading/documents_and_nodes/) | Ingest complex 2-column PDFs with tables and extract clean structured markdown nodes. | `[x]` ✅ Completed |
 | 13 | Chunking Strategies: Semantic, Recursive & Parent-Child | `Fixed vs Recursive character splitting, semantic boundary chunking, small-to-big / parent-child chunks` | [Watch Video](https://www.youtube.com/watch?v=8OJC21T2SL4) | [Read Docs](https://python.langchain.com/docs/how_to/#text-splitters) | Compare chunk coherence between recursive splitting and semantic similarity chunking on legal documents. | `[ ]` ⚪ Not Started |
 | 14 | Dense Embeddings & Vector Stores (Qdrant / Chroma / pgvector) | `Transformer embeddings, dimensionality, HNSW graph indexing, distance metrics (Cosine vs Dot vs L2)` | [Watch Video](https://www.youtube.com/watch?v=QdDoFfkVkcw) | [Read Docs](https://qdrant.tech/documentation/concepts/) | Index 1,000 document chunks into a local vector database and query with metadata payload filters. | `[ ]` ⚪ Not Started |
 | 15 | Sparse Lexical Retrieval & BM25 / SPLADE | `Term frequency, inverse document frequency (TF-IDF), BM25 scoring, exact keyword matches, vocabulary mismatch` | [Watch Video](https://www.youtube.com/watch?v=ruBm9WywevM) | [Read Docs](https://github.com/dorianbrown/rank_bm25) | Implement BM25 search over a technical documentation corpus and compare results with dense vector search. | `[ ]` ⚪ Not Started |

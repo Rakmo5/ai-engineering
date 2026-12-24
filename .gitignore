@@ -58,3 +58,4 @@ vector_db/
 htmlcov/
 *.log
 logs/
+02-advanced-rag/sample_2col.pdf
