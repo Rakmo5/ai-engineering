@@ -75,3 +75,29 @@ if __name__ == "__main__":
 ### Conceptual Comment (2 Lines at Top of File)
 1. Why does `recursive_chunk` outperform `fixed_chunk` on structured legal/technical docs?
 2. Why does Parent-Child chunking give better **retrieval precision** AND better **LLM answer completeness**?
+
+
+
+---
+
+<!-- Notes -->
+# Notes
+
+### Chunking 
+
+1. Chunking should always be done cosidering the task we want to do it for , so we should always begin with asking what is the optimal way for me to pass the data for this task   
+
+
+### Types of chunking
+1. Character splitting : split text by fixed static character count with optional overlap, this is simple but barely useful 
+
+2. Recursive character splitting: split the text by predefined seperatiors (its like regex) it preserves natural paragraphs (mostly used)
+
+3. Document specific splitting : uses format aware rules and specialized parsers for different kind of documents 
+.md : # or ## and stuff
+json : dictionary values 
+pdf : spacing
+
+4. semantic splitting : uses text embeddings and distance thresholds between sentences group, useful when someone writes continuous essay with no proper seperators or structured doc
+
+5. Agentic splitting: highly costly and time consuming , but its highquality .LLM decides the propositions and filters the info and creates the chunks on the go
